@@ -700,5 +700,13 @@
     "激活时间": null,
     "激活主机ip地址": null,
     "系统信息": null
+  },
+  {
+    "激活码": "AAAAAAAA8YMU28-T4SENZWWRWNP7U-S2DDUUCCEW37L8-R76LUPGNGBBVTD",
+    "是否激活": false,
+    "激活时间": null,
+    "激活主机ip地址": null,
+    "系统信息": null,
+    "设备码": "8860-745F-CA27-D25E"
   }
 ]

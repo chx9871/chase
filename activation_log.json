@@ -20,5 +20,16 @@
     "设备码": "IOS-TEST",
     "IP": "",
     "版本": ""
+  },
+  {
+    "时间": "2026-12-17 02:04:30",
+    "激活码": "AAAAAAAAAAAAAA-AAAAAAALTPBLTQ-JS2CLPXKZN5GNH-BMMGU9J7YNYWUR",
+    "结果": "成功",
+    "平台": "Android",
+    "设备": "LDPlayer",
+    "系统": "Android 14",
+    "设备码": "17a85782752a0205",
+    "IP": "",
+    "版本": ""
   }
 ]

@@ -33,10 +33,12 @@
   },
   {
     "激活码": "AAAAAAAAAAAAAA-AAAAAAALTPBLTQ-JS2CLPXKZN5GNH-BMMGU9J7YNYWUR",
-    "是否激活": false,
-    "激活时间": null,
-    "激活主机ip地址": null,
-    "系统信息": null
+    "是否激活": true,
+    "激活时间": "2026-12-17 02:04:28",
+    "激活主机ip地址": "",
+    "系统信息": "Windows 10 (AMD64)",
+    "机器码": "17a85782752a0205",
+    "设备码": "17a85782752a0205"
   },
   {
     "激活码": "AAAAAAAAAAAAAA-AAAAAAADCTGNWW-HDZ5KEBYT7AZCG-RAF8LNGZFY7KQA",

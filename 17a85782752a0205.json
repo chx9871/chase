@@ -129,6 +129,13 @@
       "IP": "211.158.111.80",
       "激活码": "AAAAAAAAAAAAAA-AAAAAAALTPBLTQ-JS2CLPXKZN5GNH-BMMGU9J7YNYWUR",
       "结果": "卡密无效（是否有效=1）"
+    },
+    {
+      "时间": "2026-12-17 02:39:09",
+      "设备码": "17a85782752a0205",
+      "IP": "211.158.111.80",
+      "激活码": "AAAAAAAAAAAAAA-AAAAAAALTPBLTQ-JS2CLPXKZN5GNH-BMMGU9J7YNYWUR",
+      "结果": "卡密有效"
     }
   ]
 }

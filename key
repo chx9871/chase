@@ -1,10 +1,12 @@
 [
   {
     "激活码": "AAAAAAAAAAAAAA-AAAAAAAZ5XUJ25-NQUZE7KTDL587F-GM7H9WD4774UBW",
-    "是否激活": false,
-    "激活时间": null,
-    "激活主机ip地址": null,
-    "系统信息": null
+    "是否激活": true,
+    "激活时间": "2026-12-17 00:58:10",
+    "激活主机ip地址": "1.2.3.4",
+    "系统信息": "Windows 11 (AMD64)",
+    "机器码": "8860-745F-CA27-D25E",
+    "设备码": "8860-745F-CA27-D25E"
   },
   {
     "激活码": "AAAAAAAAAAAAAA-AAAAAAAHHA5X3P-R9CAQF3PVV5FH9-R7PJK8W7GJNXNN",

@@ -1,25 +1,5 @@
 [
   {
-    "激活码": "AAAAAAAAAAAAAA-AAAAAAAZ5XUJ25-NQUZE7KTDL587F-GM7H9WD4774UBW",
-    "是否激活": true,
-    "激活时间": "2026-12-17 00:58:10",
-    "激活主机ip地址": "1.2.3.4",
-    "系统信息": "Windows 11 (AMD64)",
-    "机器码": "8860-745F-CA27-D25E",
-    "设备码": "8860-745F-CA27-D25E",
-    "是否有效": 2
-  },
-  {
-    "激活码": "AAAAAAAAAAAAAA-AAAAAAAHHA5X3P-R9CAQF3PVV5FH9-R7PJK8W7GJNXNN",
-    "是否激活": true,
-    "激活时间": "2026-12-17 01:17:33",
-    "激活主机ip地址": "5.6.7.8",
-    "系统信息": "Windows 10 (AMD64)",
-    "机器码": "AND-TEST-01",
-    "设备码": "AND-TEST-01",
-    "是否有效": 2
-  },
-  {
     "激活码": "AAAAAAAAAAAAAA-AAAAAAANV8T7RE-KBK55J4KVDAAU6-FQSTTLMXGNDBKV",
     "是否激活": false,
     "激活时间": null,
@@ -33,16 +13,6 @@
     "激活时间": null,
     "激活主机ip地址": null,
     "系统信息": null,
-    "是否有效": 2
-  },
-  {
-    "激活码": "AAAAAAAAAAAAAA-AAAAAAALTPBLTQ-JS2CLPXKZN5GNH-BMMGU9J7YNYWUR",
-    "是否激活": true,
-    "激活时间": "2026-12-17 02:04:28",
-    "激活主机ip地址": "",
-    "系统信息": "Windows 10 (AMD64)",
-    "机器码": "17a85782752a0205",
-    "设备码": "17a85782752a0205",
     "是否有效": 2
   },
   {
@@ -803,16 +773,6 @@
     "激活时间": null,
     "激活主机ip地址": null,
     "系统信息": null,
-    "是否有效": 2
-  },
-  {
-    "激活码": "AAAAAAAA8YMU28-T4SENZWWRWNP7U-S2DDUUCCEW37L8-R76LUPGNGBBVTD",
-    "是否激活": true,
-    "激活时间": "2026-12-17 01:11:54",
-    "激活主机ip地址": "",
-    "系统信息": "",
-    "设备码": "8860-745F-CA27-D25E",
-    "机器码": "8860-745F-CA27-D25E",
     "是否有效": 2
   },
   {

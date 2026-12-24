@@ -74,6 +74,13 @@
       "IP": "109.122.3.152",
       "激活码": "AAAAAAAAAAAAAA-AAAAAABA2M3VW6-YZ57K6FH9XDGMT-SN8PDBFWBJU9M7",
       "结果": "卡密无效（是否有效=1）"
+    },
+    {
+      "时间": "2026-12-24 23:13:26",
+      "设备码": "061437e9f6baa8b6",
+      "IP": "109.122.3.152",
+      "激活码": "AAAAAAAAAAAAAAA-AAAAAAABA2M3VW6-YZ57K6FH9XDGMT-SN8PDBFWBJU9M7",
+      "结果": "该设备已锁定"
     }
   ]
 }

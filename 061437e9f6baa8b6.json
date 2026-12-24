@@ -67,6 +67,13 @@
       "IP": "103.127.218.35",
       "激活码": "AAAAAAAAAAAAAA-AAAAAAB5HD5A7S-FJHPTTKE8AKAL9-MQPLYRWANU9S3Y",
       "结果": "卡密有效"
+    },
+    {
+      "时间": "2026-12-24 23:10:10",
+      "设备码": "061437e9f6baa8b6",
+      "IP": "109.122.3.152",
+      "激活码": "AAAAAAAAAAAAAA-AAAAAABA2M3VW6-YZ57K6FH9XDGMT-SN8PDBFWBJU9M7",
+      "结果": "卡密无效（是否有效=1）"
     }
   ]
 }

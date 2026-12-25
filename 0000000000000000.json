@@ -25,6 +25,13 @@
       "IP": "216.236.45.165",
       "激活码": "AAAAAAAAAAAAAA-AAAAAABQKD6SR6-W64B2VYCQ43U2R-ZJDXHXGUEEQD7",
       "结果": "该设备已锁定"
+    },
+    {
+      "时间": "2026-12-26 07:49:25",
+      "设备码": "0000000000000000",
+      "IP": "216.236.45.165",
+      "激活码": "AAAAAAAAAAAAAA-AAAAAABQKD6SR6-W64B2VYCQ43U2R-ZJDXHXGUEEQD7",
+      "结果": "卡密无效"
     }
   ]
 }
